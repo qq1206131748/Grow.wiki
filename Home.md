@@ -1,1 +1,1 @@
-https://github.com/qq1206131748/github-actions-youtube-dl/releases/download/390877425/downloads.tar.gz
+https://portswigger.net/burp/releases/download?product=community&version=2020.12.1&type=WindowsX64
