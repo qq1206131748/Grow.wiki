@@ -1,1 +1,2 @@
-https://portswigger.net/burp/releases/download?product=community&version=2020.12.1&type=WindowsX64
+https://github.com/Medicean/PortScan/archive/master.zip
+https://github.com/Medicean/SuperTerm/archive/master.zip
